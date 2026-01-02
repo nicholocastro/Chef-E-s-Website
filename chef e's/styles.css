@@ -1,0 +1,136 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* NAV / HEADER */
+.hero {
+  background: url('https://via.placeholder.com/1600x900') center/cover no-repeat;
+  height: 70vh;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+nav .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+nav .nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-buttons .btn {
+  margin: 10px;
+}
+
+/* BUTTONS */
+.btn {
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.primary {
+  background: #d65a31;
+  color: white;
+}
+
+.secondary {
+  background: #fff;
+  color: #d65a31;
+  border: 2px solid #d65a31;
+}
+
+/* SECTIONS */
+.section {
+  padding: 70px 0;
+  text-align: center;
+}
+
+h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* MENU CARDS */
+.menu-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.card {
+  width: 300px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.feature {
+  width: 200px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* TESTIMONIAL */
+.testimonials blockquote {
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* CONTACT */
+.contact p {
+  margin: 12px 0;
+}
+
+.footer {
+  padding: 20px 0;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
